@@ -1,0 +1,8 @@
+{
+  "name": "BP4me",
+  "description": "Blood pressure logger that reads your digital monitor's screen with visual AI, tracks trends, syncs to the cloud, and generates physician PDF reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
